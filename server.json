@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ettathejetta/x402-gateway",
   "title": "x402-gateway",
-  "description": "Pay-per-call MCP proxy for citation verification, JSON extraction, and crypto signal audits on x402 v2 / Base USDC.",
+  "description": "Pay-per-call MCP proxy for citation verification, JSON extraction, and crypto audits on Base USDC.",
   "repository": {
     "url": "https://github.com/ettathejetta/x402-gateway-mcp",
     "source": "github"
